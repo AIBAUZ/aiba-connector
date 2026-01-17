@@ -1,0 +1,19 @@
+# Development files
+node_modules/
+src-tauri/target/
+.next/
+out/
+
+# Keep only updates directory
+!updates/
+
+# Git
+.git/
+.github/
+
+# Environment
+.env*
+
+# Docs
+*.md
+!updates/*.md
